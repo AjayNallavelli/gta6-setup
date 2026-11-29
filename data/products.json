@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -85,7 +85,7 @@
    "rank": 3,
    "why": "Listing shows 3 HDMI 2.1 ports with ALLM and VRR on a QLED panel. Refresh rate is listed as 60Hz, so 4K120 is not advertised.",
    "price": 36490,
-   "price_checked": "2026-11-28",
+   "price_checked": "2026-11-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0FJLSNZBW",
    "size_inch": "55"
@@ -103,8 +103,8 @@
    ],
    "rank": 3,
    "why": "Listing shows ALLM and eARC on HDMI and LG's α7 processor. Native 60Hz, so no 4K120.",
-   "price": 45990,
-   "price_checked": "2026-11-19",
+   "price": 43499,
+   "price_checked": "2026-11-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GTZ8WM5W",
    "size_inch": "55"
@@ -180,7 +180,7 @@
    "rank": 6,
    "why": "Best match for console gaming in this list: listing shows 3 HDMI 2.1 ports, a 144Hz Game Mode Pro and Dolby Vision on a QLED panel.",
    "price": 42990,
-   "price_checked": "2026-11-28",
+   "price_checked": "2026-11-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F4WZWKSL",
    "size_inch": "55"
@@ -198,13 +198,12 @@
    ],
    "rank": 1,
    "why": "Cheapest option here: Rapid IPS, 200Hz, HDMI 2.0b input listed at FHD@200Hz. Full HD only.",
-   "price": null,
-   "price_checked": "2026-11-21",
-   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "price": 8599,
+   "price_checked": "2026-11-29",
+   "availability": "Only 1 left in stock.",
    "source": "https://www.amazon.in/dp/B0DQP36N7T",
    "last_price": 8599,
-   "last_price_date": "2026-11-19",
-   "price_note": "Currently unavailable on Amazon.in when checked."
+   "last_price_date": "2026-11-19"
   },
   {
    "asin": "B0D4YPL67T",
@@ -220,7 +219,7 @@
    "rank": 2,
    "why": "23.8-inch IPS, 180Hz, 1ms, HDR10 and 99% sRGB per the listing.",
    "price": null,
-   "price_checked": "2026-11-25",
+   "price_checked": "2026-11-29",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0D4YPL67T",
    "last_price": 9999,
@@ -277,7 +276,7 @@
    "rank": 4,
    "why": "QHD (2560x1440) IPS, 180Hz, and the listing shows 2 HDMI 2.1 ports. Sharper than Full HD at a modest price.",
    "price": 14499,
-   "price_checked": "2026-11-19",
+   "price_checked": "2026-11-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H696XFPH"
   },
@@ -402,7 +401,7 @@
    "rank": 3,
    "why": "50mm drivers and a flip-to-mute mic; the listing says consoles connect with the 3.5mm cable.",
    "price": 4495,
-   "price_checked": "2026-11-27",
+   "price_checked": "2026-11-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07QB2Y272",
    "wireless": false
@@ -455,7 +454,7 @@
    "rank": 5,
    "why": "Angled 53mm drivers and a 10mm mic; the title lists PS5 and Xbox Series X|S.",
    "price": 7499,
-   "price_checked": "2026-11-23",
+   "price_checked": "2026-11-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0C3BV19Q3",
    "wireless": false
@@ -576,7 +575,7 @@
    "rank": 3,
    "why": "Same official Xbox controller in white.",
    "price": null,
-   "price_checked": "2026-11-27",
+   "price_checked": "2026-11-29",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0F2NCQYTX",
    "last_price": 6990,
@@ -698,7 +697,7 @@
    "rank": 3,
    "why": "Listing says it carries the HDMI 2.1 Ultra High Speed certification at 48Gbps, with eARC.",
    "price": 1839,
-   "price_checked": "2026-11-24",
+   "price_checked": "2026-11-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0CFFFSFFN"
   },
@@ -746,7 +745,7 @@
    "rank": 3,
    "why": "PlayStation-licensed dock for two controllers, AC adaptor included, per the listing.",
    "price": 1925,
-   "price_checked": "2026-11-23",
+   "price_checked": "2026-11-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DP6N7ZCF"
   },
