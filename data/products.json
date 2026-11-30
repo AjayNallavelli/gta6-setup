@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -240,7 +240,7 @@
    "rank": 2,
    "why": "IPS, 200Hz, 0.5ms (MPRT) and 99% sRGB per the listing. Full HD.",
    "price": 9799,
-   "price_checked": "2026-11-28",
+   "price_checked": "2026-11-30",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H69FXJC8"
   },
