@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -122,9 +122,9 @@
    ],
    "rank": 4,
    "why": "Quantum-dot Mini LED with full-array local dimming and HDR10+/Dolby Vision, the best contrast of the 55-inch picks here. 60Hz native (120Hz via DLG).",
-   "price": 44999,
-   "price_checked": "2026-11-19",
-   "availability": "In stock",
+   "price": 44909,
+   "price_checked": "2026-12-03",
+   "availability": "Only 1 left in stock.",
    "source": "https://www.amazon.in/dp/B0H2BWX52Y",
    "size_inch": "55"
   },
