@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -199,8 +199,8 @@
    "rank": 1,
    "why": "Cheapest option here: Rapid IPS, 200Hz, HDMI 2.0b input listed at FHD@200Hz. Full HD only.",
    "price": 8599,
-   "price_checked": "2026-12-01",
-   "availability": "In stock",
+   "price_checked": "2026-12-04",
+   "availability": "Only 1 left in stock.",
    "source": "https://www.amazon.in/dp/B0DQP36N7T",
    "last_price": 8599,
    "last_price_date": "2026-11-19"
@@ -219,7 +219,7 @@
    "rank": 2,
    "why": "23.8-inch IPS, 180Hz, 1ms, HDR10 and 99% sRGB per the listing.",
    "price": null,
-   "price_checked": "2026-12-01",
+   "price_checked": "2026-12-04",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0D4YPL67T",
    "last_price": 9999,
@@ -382,7 +382,7 @@
    "rank": 3,
    "why": "3.5mm wired, 50mm drivers, memory-foam cushions; the listing says multi-platform (PC/PS/Xbox/Switch/Mobile).",
    "price": 3999,
-   "price_checked": "2026-11-25",
+   "price_checked": "2026-12-04",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B086PKMZ21",
    "wireless": false
@@ -542,10 +542,13 @@
    ],
    "rank": 5,
    "why": "Remappable inputs, swappable back buttons and changeable stick caps per the listing. Pricey; for players who want the customisation.",
-   "price": 15990,
-   "price_checked": "2026-11-19",
-   "availability": "In stock",
-   "source": "https://www.amazon.in/dp/B0BMPLHLZ9"
+   "price": null,
+   "price_checked": "2026-12-04",
+   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "source": "https://www.amazon.in/dp/B0BMPLHLZ9",
+   "last_price": 15990,
+   "last_price_date": "2026-11-19",
+   "price_note": "Currently unavailable on Amazon.in when checked."
   },
   {
    "asin": "B0FFGQ5KW8",
