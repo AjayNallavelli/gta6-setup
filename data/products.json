@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -84,8 +84,8 @@
    ],
    "rank": 3,
    "why": "Listing shows 3 HDMI 2.1 ports with ALLM and VRR on a QLED panel. Refresh rate is listed as 60Hz, so 4K120 is not advertised.",
-   "price": 36490,
-   "price_checked": "2026-11-29",
+   "price": 39990,
+   "price_checked": "2026-12-05",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0FJLSNZBW",
    "size_inch": "55"
@@ -199,7 +199,7 @@
    "rank": 1,
    "why": "Cheapest option here: Rapid IPS, 200Hz, HDMI 2.0b input listed at FHD@200Hz. Full HD only.",
    "price": 8599,
-   "price_checked": "2026-12-04",
+   "price_checked": "2026-12-05",
    "availability": "Only 1 left in stock.",
    "source": "https://www.amazon.in/dp/B0DQP36N7T",
    "last_price": 8599,
@@ -293,8 +293,8 @@
    ],
    "rank": 4,
    "why": "QHD IPS with HDMI 2.1 and DisplayPort 1.4 per the listing, 90% DCI-P3 and HDR10.",
-   "price": 15999,
-   "price_checked": "2026-11-20",
+   "price": 15555,
+   "price_checked": "2026-12-05",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08B7VX691"
   },
@@ -401,7 +401,7 @@
    "rank": 3,
    "why": "50mm drivers and a flip-to-mute mic; the listing says consoles connect with the 3.5mm cable.",
    "price": 4495,
-   "price_checked": "2026-11-29",
+   "price_checked": "2026-12-05",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07QB2Y272",
    "wireless": false
@@ -471,7 +471,7 @@
    "rank": 5,
    "why": "Wireless USB dongle, 236g, 33 hours battery per the listing; compatible with PS4/PS5.",
    "price": 7999,
-   "price_checked": "2026-11-19",
+   "price_checked": "2026-12-05",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0B4RNCRNS",
    "wireless": true
@@ -764,7 +764,7 @@
    "rank": 2,
    "why": "Rechargeable battery pack and USB-C cable for the Xbox controller, per the listing.",
    "price": 2499,
-   "price_checked": "2026-11-23",
+   "price_checked": "2026-12-05",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08HLWNLDH"
   }
