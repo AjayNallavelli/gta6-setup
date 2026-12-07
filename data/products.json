@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -180,7 +180,7 @@
    "rank": 6,
    "why": "Best match for console gaming in this list: listing shows 3 HDMI 2.1 ports, a 144Hz Game Mode Pro and Dolby Vision on a QLED panel.",
    "price": 42990,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-07",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F4WZWKSL",
    "size_inch": "55"
@@ -312,7 +312,7 @@
    "rank": 3,
    "why": "32-inch curved VA panel at QHD, 180Hz, with 2 HDMI ports per the listing. Biggest desk screen under ₹20,000 here.",
    "price": 19499,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-07",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DCBDVNLD"
   },
@@ -330,7 +330,7 @@
    "rank": 3,
    "why": "QHD Fast IPS, 180Hz, HDR10 and a 3-year manufacturer warranty per the listing. HDMI 2.0 only.",
    "price": 17999,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-07",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GF2QG5K3"
   },
@@ -418,7 +418,7 @@
    "rank": 3,
    "why": "Wireless under ₹5,000: 2.4GHz USB-A dongle plus Bluetooth 5.2, swivel-to-mute mic; the title lists PS5.",
    "price": 4999,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-07",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DXQ8X9GT",
    "wireless": true
@@ -435,7 +435,7 @@
    "rank": 4,
    "why": "Long-running wired HyperX with virtual 7.1 surround and memory foam; the title lists PC and PS5/PS4.",
    "price": 6299,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-07",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B00SAYCXWG",
    "wireless": false
@@ -454,8 +454,8 @@
    "rank": 5,
    "why": "Angled 53mm drivers and a 10mm mic; the title lists PS5 and Xbox Series X|S.",
    "price": 7499,
-   "price_checked": "2026-11-29",
-   "availability": null,
+   "price_checked": "2026-12-07",
+   "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0C3BV19Q3",
    "wireless": false
   },
@@ -616,8 +616,8 @@
    "rank": 3,
    "why": "Same drive in 2TB: room for a few more 100GB+ games. Check Sony's M.2 requirements.",
    "price": 41999,
-   "price_checked": "2026-12-06",
-   "availability": "Only 2 left in stock.",
+   "price_checked": "2026-12-07",
+   "availability": "Only 1 left in stock.",
    "source": "https://www.amazon.in/dp/B0DV32WGWM"
   },
   {
@@ -648,10 +648,10 @@
    "rank": 3,
    "why": "Xbox Series X|S games must run from internal SSD or an expansion card; the listing says the C50 matches internal storage performance. No price shown when checked.",
    "price": null,
-   "price_checked": "2026-12-06",
-   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "price_checked": "2026-12-07",
+   "availability": null,
    "source": "https://www.amazon.in/dp/B0C44XVWCH",
-   "price_note": "Currently unavailable on Amazon.in when checked."
+   "price_note": "No price shown on the Amazon.in page when checked."
   },
   {
    "asin": "B07VSG5SXZ",
@@ -667,7 +667,7 @@
    "rank": 1,
    "why": "Listing says 48Gbps with 4K at 120Hz support. Cheapest HDMI 2.1 cable here.",
    "price": 499,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-07",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07VSG5SXZ"
   },
@@ -685,7 +685,7 @@
    "rank": 2,
    "why": "Listing says 48Gbps, 4K@120Hz, ALLM, eARC.",
    "price": 1229,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-07",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08HRG2MB5"
   },
@@ -754,7 +754,7 @@
    "rank": 3,
    "why": "PlayStation-licensed dock for two controllers, AC adaptor included, per the listing.",
    "price": 1999,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-07",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DP6N7ZCF"
   },
