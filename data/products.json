@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -14,7 +14,7 @@
    "rank": 1,
    "why": "Sony's current PS5 (Slim). GTA 6 is listed for PS5 on Rockstar's and PlayStation's official pages.",
    "price": null,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0GNMKL3VP",
    "price_note": "Currently unavailable on Amazon.in when checked."
@@ -30,7 +30,7 @@
    "rank": 1,
    "why": "The cheapest way into Xbox Series X|S, which Rockstar lists for GTA 6. All-digital, 512GB internal storage.",
    "price": null,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B09NPR1GLZ",
    "price_note": "Currently unavailable on Amazon.in when checked."
@@ -46,7 +46,7 @@
    "rank": 1,
    "why": "Xbox Series X|S is a listed GTA 6 platform. Amazon.in only showed a third-party seller at an abnormal price when checked.",
    "price": null,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B08H75RTZ8",
    "ignore_price": true,
@@ -66,7 +66,7 @@
    "rank": 2,
    "why": "Entry 55-inch 4K with Dolby Vision; listing mentions a 120Hz game booster (DLG) but a 60Hz native panel, and 3 HDMI ports.",
    "price": 36999,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F6YVKDR2",
    "size_inch": "55"
@@ -85,7 +85,7 @@
    "rank": 3,
    "why": "Listing shows 3 HDMI 2.1 ports with ALLM and VRR on a QLED panel. Refresh rate is listed as 60Hz, so 4K120 is not advertised.",
    "price": 39990,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0FJLSNZBW",
    "size_inch": "55"
@@ -104,7 +104,7 @@
    "rank": 3,
    "why": "Listing shows ALLM and eARC on HDMI and LG's α7 processor. Native 60Hz, so no 4K120.",
    "price": 43499,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GTZ8WM5W",
    "size_inch": "55"
@@ -123,7 +123,7 @@
    "rank": 4,
    "why": "Quantum-dot Mini LED with full-array local dimming and HDR10+/Dolby Vision, the best contrast of the 55-inch picks here. 60Hz native (120Hz via DLG).",
    "price": 43999,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "Only 1 left in stock.",
    "source": "https://www.amazon.in/dp/B0H2BWX52Y",
    "size_inch": "55"
@@ -142,7 +142,7 @@
    "rank": 4,
    "why": "Sony's 55-inch with a Game Menu and ALLM/eARC (HDMI 2.1 compatible) per the listing. 60Hz panel; you pay for the brand and processing.",
    "price": 62990,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F7X5FC43",
    "size_inch": "55"
@@ -161,7 +161,7 @@
    "rank": 5,
    "why": "Largest screen here at 65 inches; listing says 120Hz refresh (DLG 288Hz) with VRR and a Game Master mode.",
    "price": 49999,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GYD83B13",
    "size_inch": "65"
@@ -180,7 +180,7 @@
    "rank": 6,
    "why": "Best match for console gaming in this list: listing shows 3 HDMI 2.1 ports, a 144Hz Game Mode Pro and Dolby Vision on a QLED panel.",
    "price": 42990,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F4WZWKSL",
    "size_inch": "55"
@@ -199,8 +199,8 @@
    "rank": 1,
    "why": "Cheapest option here: Rapid IPS, 200Hz, HDMI 2.0b input listed at FHD@200Hz. Full HD only.",
    "price": 8599,
-   "price_checked": "2026-12-06",
-   "availability": "Only 1 left in stock.",
+   "price_checked": "2026-12-08",
+   "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DQP36N7T",
    "last_price": 8599,
    "last_price_date": "2026-11-19"
@@ -219,7 +219,7 @@
    "rank": 2,
    "why": "23.8-inch IPS, 180Hz, 1ms, HDR10 and 99% sRGB per the listing.",
    "price": null,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0D4YPL67T",
    "last_price": 9999,
@@ -240,7 +240,7 @@
    "rank": 2,
    "why": "IPS, 200Hz, 0.5ms (MPRT) and 99% sRGB per the listing. Full HD.",
    "price": 9299,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H69FXJC8"
   },
@@ -258,7 +258,7 @@
    "rank": 2,
    "why": "27-inch IPS, 144Hz, 1ms MBR with a Dynamic Action Sync mode to cut input lag, per the listing. Full HD stretched over 27 inches.",
    "price": 10599,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0HFSLVGBK"
   },
@@ -276,7 +276,7 @@
    "rank": 4,
    "why": "QHD (2560x1440) IPS, 180Hz, and the listing shows 2 HDMI 2.1 ports. Sharper than Full HD at a modest price.",
    "price": 13999,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H696XFPH"
   },
@@ -294,7 +294,7 @@
    "rank": 4,
    "why": "QHD IPS with HDMI 2.1 and DisplayPort 1.4 per the listing, 90% DCI-P3 and HDR10.",
    "price": 15555,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08B7VX691"
   },
@@ -312,7 +312,7 @@
    "rank": 3,
    "why": "32-inch curved VA panel at QHD, 180Hz, with 2 HDMI ports per the listing. Biggest desk screen under ₹20,000 here.",
    "price": 19499,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DCBDVNLD"
   },
@@ -330,7 +330,7 @@
    "rank": 3,
    "why": "QHD Fast IPS, 180Hz, HDR10 and a 3-year manufacturer warranty per the listing. HDMI 2.0 only.",
    "price": 17999,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GF2QG5K3"
   },
@@ -348,7 +348,7 @@
    "rank": 6,
    "why": "True 4K IPS with 2 HDMI 2.1 ports per the listing: the monitor to pick for 4K at high refresh from a console.",
    "price": 25599,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H7VRS6S9"
   },
@@ -363,7 +363,7 @@
    "rank": 1,
    "why": "Wired PS5/PS4/PC headset with 50mm drivers, flip-to-mute mic and Tempest 3D Audio support per the listing. Cheapest here.",
    "price": 2299,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F18JLKZW",
    "wireless": false
@@ -382,7 +382,7 @@
    "rank": 3,
    "why": "3.5mm wired, 50mm drivers, memory-foam cushions; the listing says multi-platform (PC/PS/Xbox/Switch/Mobile).",
    "price": 3595,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B086PKMZ21",
    "wireless": false
@@ -401,7 +401,7 @@
    "rank": 3,
    "why": "50mm drivers and a flip-to-mute mic; the listing says consoles connect with the 3.5mm cable.",
    "price": 4495,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07QB2Y272",
    "wireless": false
@@ -418,7 +418,7 @@
    "rank": 3,
    "why": "Wireless under ₹5,000: 2.4GHz USB-A dongle plus Bluetooth 5.2, swivel-to-mute mic; the title lists PS5.",
    "price": 4999,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DXQ8X9GT",
    "wireless": true
@@ -435,7 +435,7 @@
    "rank": 4,
    "why": "Long-running wired HyperX with virtual 7.1 surround and memory foam; the title lists PC and PS5/PS4.",
    "price": 6299,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B00SAYCXWG",
    "wireless": false
@@ -454,7 +454,7 @@
    "rank": 5,
    "why": "Angled 53mm drivers and a 10mm mic; the title lists PS5 and Xbox Series X|S.",
    "price": 7499,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0C3BV19Q3",
    "wireless": false
@@ -471,7 +471,7 @@
    "rank": 5,
    "why": "Wireless USB dongle, 236g, 33 hours battery per the listing; compatible with PS4/PS5.",
    "price": 7999,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0B4RNCRNS",
    "wireless": true
@@ -488,7 +488,7 @@
    "rank": 6,
    "why": "Sony-made wireless headset with 360 Spatial Sound, 28-hour battery and 2.4GHz dongle; the listing says it works with PS5.",
    "price": null,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0CNPD3NSK",
    "wireless": true,
@@ -508,7 +508,7 @@
    "rank": 1,
    "why": "Third-party PS5 pad with drift-resistant Hall-effect sticks and a 10-hour battery per the listing. A cheap second pad.",
    "price": 4299,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0HN49PKLM"
   },
@@ -524,7 +524,7 @@
    "rank": 3,
    "why": "Sony's own PS5 controller with haptics and adaptive triggers, in a special-edition colour (the standard DualSense listing was unavailable when checked).",
    "price": null,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0HGGC5XGQ",
    "last_price": 7490,
@@ -543,7 +543,7 @@
    "rank": 5,
    "why": "Remappable inputs, swappable back buttons and changeable stick caps per the listing. Pricey; for players who want the customisation.",
    "price": null,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0BMPLHLZ9",
    "last_price": 15990,
@@ -561,13 +561,12 @@
    ],
    "rank": 3,
    "why": "The official Xbox controller for Series X|S: textured grips and a hybrid D-pad per the listing.",
-   "price": null,
-   "price_checked": "2026-12-06",
-   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "price": 6990,
+   "price_checked": "2026-12-08",
+   "availability": "Only 1 left in stock.",
    "source": "https://www.amazon.in/dp/B0FFGQ5KW8",
    "last_price": 6990,
-   "last_price_date": "2026-11-23",
-   "price_note": "Currently unavailable on Amazon.in when checked."
+   "last_price_date": "2026-11-23"
   },
   {
    "asin": "B0F2NCQYTX",
@@ -580,13 +579,12 @@
    ],
    "rank": 3,
    "why": "Same official Xbox controller in white.",
-   "price": null,
-   "price_checked": "2026-12-06",
-   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "price": 6990,
+   "price_checked": "2026-12-08",
+   "availability": "Only 2 left in stock.",
    "source": "https://www.amazon.in/dp/B0F2NCQYTX",
    "last_price": 6990,
-   "last_price_date": "2026-11-23",
-   "price_note": "Currently unavailable on Amazon.in when checked."
+   "last_price_date": "2026-11-23"
   },
   {
    "asin": "B0DV3C5HQH",
@@ -599,9 +597,9 @@
    ],
    "rank": 2,
    "why": "M.2 2280 PCIe 4.0 NVMe, up to 7,100MB/s read, with heatsink per the listing: the form factor and heatsink the PS5's M.2 slot needs. Check Sony's M.2 requirements before buying.",
-   "price": 18385,
-   "price_checked": "2026-12-06",
-   "availability": "Only 1 left in stock.",
+   "price": 18389,
+   "price_checked": "2026-12-08",
+   "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DV3C5HQH"
   },
   {
@@ -616,8 +614,8 @@
    "rank": 3,
    "why": "Same drive in 2TB: room for a few more 100GB+ games. Check Sony's M.2 requirements.",
    "price": 41999,
-   "price_checked": "2026-12-07",
-   "availability": "Only 1 left in stock.",
+   "price_checked": "2026-12-08",
+   "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DV32WGWM"
   },
   {
@@ -632,7 +630,7 @@
    "rank": 4,
    "why": "Listed as an officially licensed M.2 SSD for PS5 with a PS5-specific heatsink, up to 7,300MB/s read. The safest, most expensive choice.",
    "price": 62499,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0C47ZX1WB"
   },
@@ -648,7 +646,7 @@
    "rank": 3,
    "why": "Xbox Series X|S games must run from internal SSD or an expansion card; the listing says the C50 matches internal storage performance. No price shown when checked.",
    "price": null,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": null,
    "source": "https://www.amazon.in/dp/B0C44XVWCH",
    "price_note": "No price shown on the Amazon.in page when checked."
@@ -667,7 +665,7 @@
    "rank": 1,
    "why": "Listing says 48Gbps with 4K at 120Hz support. Cheapest HDMI 2.1 cable here.",
    "price": 499,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07VSG5SXZ"
   },
@@ -685,7 +683,7 @@
    "rank": 2,
    "why": "Listing says 48Gbps, 4K@120Hz, ALLM, eARC.",
    "price": 1229,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08HRG2MB5"
   },
@@ -703,7 +701,7 @@
    "rank": 3,
    "why": "Listing says it carries the HDMI 2.1 Ultra High Speed certification at 48Gbps, with eARC.",
    "price": 1747,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0CFFFSFFN"
   },
@@ -718,13 +716,12 @@
    ],
    "rank": 1,
    "why": "Charges two DualSense or DualSense Edge controllers at once via pogo pins, per the listing.",
-   "price": null,
-   "price_checked": "2026-12-06",
-   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "price": 849,
+   "price_checked": "2026-12-08",
+   "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F8MZV8PK",
    "last_price": 849,
-   "last_price_date": "2026-11-27",
-   "price_note": "Currently unavailable on Amazon.in when checked."
+   "last_price_date": "2026-11-27"
   },
   {
    "asin": "B0C8RGL1JG",
@@ -738,7 +735,7 @@
    "rank": 2,
    "why": "PlayStation-licensed single dock with a weighted base, per the listing.",
    "price": 1299,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0C8RGL1JG"
   },
@@ -754,7 +751,7 @@
    "rank": 3,
    "why": "PlayStation-licensed dock for two controllers, AC adaptor included, per the listing.",
    "price": 1999,
-   "price_checked": "2026-12-07",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DP6N7ZCF"
   },
@@ -770,7 +767,7 @@
    "rank": 2,
    "why": "Rechargeable battery pack and USB-C cable for the Xbox controller, per the listing.",
    "price": 2499,
-   "price_checked": "2026-12-06",
+   "price_checked": "2026-12-08",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08HLWNLDH"
   }
