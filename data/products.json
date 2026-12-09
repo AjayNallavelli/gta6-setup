@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -85,7 +85,7 @@
    "rank": 3,
    "why": "Listing shows 3 HDMI 2.1 ports with ALLM and VRR on a QLED panel. Refresh rate is listed as 60Hz, so 4K120 is not advertised.",
    "price": 39990,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0FJLSNZBW",
    "size_inch": "55"
@@ -104,7 +104,7 @@
    "rank": 3,
    "why": "Listing shows ALLM and eARC on HDMI and LG's α7 processor. Native 60Hz, so no 4K120.",
    "price": 43499,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GTZ8WM5W",
    "size_inch": "55"
@@ -142,7 +142,7 @@
    "rank": 4,
    "why": "Sony's 55-inch with a Game Menu and ALLM/eARC (HDMI 2.1 compatible) per the listing. 60Hz panel; you pay for the brand and processing.",
    "price": 62990,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F7X5FC43",
    "size_inch": "55"
@@ -276,7 +276,7 @@
    "rank": 4,
    "why": "QHD (2560x1440) IPS, 180Hz, and the listing shows 2 HDMI 2.1 ports. Sharper than Full HD at a modest price.",
    "price": 13999,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H696XFPH"
   },
@@ -348,7 +348,7 @@
    "rank": 6,
    "why": "True 4K IPS with 2 HDMI 2.1 ports per the listing: the monitor to pick for 4K at high refresh from a console.",
    "price": 25599,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H7VRS6S9"
   },
@@ -418,7 +418,7 @@
    "rank": 3,
    "why": "Wireless under ₹5,000: 2.4GHz USB-A dongle plus Bluetooth 5.2, swivel-to-mute mic; the title lists PS5.",
    "price": 4999,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DXQ8X9GT",
    "wireless": true
@@ -471,7 +471,7 @@
    "rank": 5,
    "why": "Wireless USB dongle, 236g, 33 hours battery per the listing; compatible with PS4/PS5.",
    "price": 7999,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0B4RNCRNS",
    "wireless": true
@@ -508,7 +508,7 @@
    "rank": 1,
    "why": "Third-party PS5 pad with drift-resistant Hall-effect sticks and a 10-hour battery per the listing. A cheap second pad.",
    "price": 4299,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0HN49PKLM"
   },
@@ -543,7 +543,7 @@
    "rank": 5,
    "why": "Remappable inputs, swappable back buttons and changeable stick caps per the listing. Pricey; for players who want the customisation.",
    "price": null,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0BMPLHLZ9",
    "last_price": 15990,
@@ -613,9 +613,9 @@
    ],
    "rank": 3,
    "why": "Same drive in 2TB: room for a few more 100GB+ games. Check Sony's M.2 requirements.",
-   "price": 41999,
-   "price_checked": "2026-12-08",
-   "availability": "In stock",
+   "price": 42499,
+   "price_checked": "2026-12-09",
+   "availability": "Only 2 left in stock.",
    "source": "https://www.amazon.in/dp/B0DV32WGWM"
   },
   {
@@ -665,7 +665,7 @@
    "rank": 1,
    "why": "Listing says 48Gbps with 4K at 120Hz support. Cheapest HDMI 2.1 cable here.",
    "price": 499,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07VSG5SXZ"
   },
@@ -735,7 +735,7 @@
    "rank": 2,
    "why": "PlayStation-licensed single dock with a weighted base, per the listing.",
    "price": 1299,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0C8RGL1JG"
   },
@@ -751,7 +751,7 @@
    "rank": 3,
    "why": "PlayStation-licensed dock for two controllers, AC adaptor included, per the listing.",
    "price": 1999,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-09",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DP6N7ZCF"
   },
