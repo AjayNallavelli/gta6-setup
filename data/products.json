@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -161,7 +161,7 @@
    "rank": 5,
    "why": "Largest screen here at 65 inches; listing says 120Hz refresh (DLG 288Hz) with VRR and a Game Master mode.",
    "price": 49999,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-10",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GYD83B13",
    "size_inch": "65"
@@ -330,7 +330,7 @@
    "rank": 3,
    "why": "QHD Fast IPS, 180Hz, HDR10 and a 3-year manufacturer warranty per the listing. HDMI 2.0 only.",
    "price": 17999,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-10",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GF2QG5K3"
   },
@@ -418,7 +418,7 @@
    "rank": 3,
    "why": "Wireless under ₹5,000: 2.4GHz USB-A dongle plus Bluetooth 5.2, swivel-to-mute mic; the title lists PS5.",
    "price": 4999,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-10",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DXQ8X9GT",
    "wireless": true
@@ -454,7 +454,7 @@
    "rank": 5,
    "why": "Angled 53mm drivers and a 10mm mic; the title lists PS5 and Xbox Series X|S.",
    "price": 7499,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-10",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0C3BV19Q3",
    "wireless": false
@@ -543,7 +543,7 @@
    "rank": 5,
    "why": "Remappable inputs, swappable back buttons and changeable stick caps per the listing. Pricey; for players who want the customisation.",
    "price": null,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-10",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0BMPLHLZ9",
    "last_price": 15990,
@@ -614,7 +614,7 @@
    "rank": 3,
    "why": "Same drive in 2TB: room for a few more 100GB+ games. Check Sony's M.2 requirements.",
    "price": 42499,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-10",
    "availability": "Only 2 left in stock.",
    "source": "https://www.amazon.in/dp/B0DV32WGWM"
   },
@@ -665,7 +665,7 @@
    "rank": 1,
    "why": "Listing says 48Gbps with 4K at 120Hz support. Cheapest HDMI 2.1 cable here.",
    "price": 499,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-10",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07VSG5SXZ"
   },
@@ -717,7 +717,7 @@
    "rank": 1,
    "why": "Charges two DualSense or DualSense Edge controllers at once via pogo pins, per the listing.",
    "price": 849,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-10",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F8MZV8PK",
    "last_price": 849,
