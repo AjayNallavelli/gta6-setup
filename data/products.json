@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -219,7 +219,7 @@
    "rank": 2,
    "why": "23.8-inch IPS, 180Hz, 1ms, HDR10 and 99% sRGB per the listing.",
    "price": null,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-11",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0D4YPL67T",
    "last_price": 9999,
@@ -258,7 +258,7 @@
    "rank": 2,
    "why": "27-inch IPS, 144Hz, 1ms MBR with a Dynamic Action Sync mode to cut input lag, per the listing. Full HD stretched over 27 inches.",
    "price": 10599,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-11",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0HFSLVGBK"
   },
@@ -294,7 +294,7 @@
    "rank": 4,
    "why": "QHD IPS with HDMI 2.1 and DisplayPort 1.4 per the listing, 90% DCI-P3 and HDR10.",
    "price": 15555,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-11",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08B7VX691"
   },
@@ -579,12 +579,13 @@
    ],
    "rank": 3,
    "why": "Same official Xbox controller in white.",
-   "price": 6990,
-   "price_checked": "2026-12-08",
-   "availability": "Only 2 left in stock.",
+   "price": null,
+   "price_checked": "2026-12-11",
+   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0F2NCQYTX",
    "last_price": 6990,
-   "last_price_date": "2026-11-23"
+   "last_price_date": "2026-12-08",
+   "price_note": "Currently unavailable on Amazon.in when checked."
   },
   {
    "asin": "B0DV3C5HQH",
@@ -665,7 +666,7 @@
    "rank": 1,
    "why": "Listing says 48Gbps with 4K at 120Hz support. Cheapest HDMI 2.1 cable here.",
    "price": 499,
-   "price_checked": "2026-12-10",
+   "price_checked": "2026-12-11",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07VSG5SXZ"
   },
@@ -751,7 +752,7 @@
    "rank": 3,
    "why": "PlayStation-licensed dock for two controllers, AC adaptor included, per the listing.",
    "price": 1999,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-11",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DP6N7ZCF"
   },
