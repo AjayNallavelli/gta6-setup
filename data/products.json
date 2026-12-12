@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -122,11 +122,14 @@
    ],
    "rank": 4,
    "why": "Quantum-dot Mini LED with full-array local dimming and HDR10+/Dolby Vision, the best contrast of the 55-inch picks here. 60Hz native (120Hz via DLG).",
-   "price": 43999,
-   "price_checked": "2026-12-08",
-   "availability": "Only 1 left in stock.",
+   "price": null,
+   "price_checked": "2026-12-12",
+   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0H2BWX52Y",
-   "size_inch": "55"
+   "size_inch": "55",
+   "last_price": 43999,
+   "last_price_date": "2026-12-08",
+   "price_note": "Currently unavailable on Amazon.in when checked."
   },
   {
    "asin": "B0F7X5FC43",
@@ -141,8 +144,8 @@
    ],
    "rank": 4,
    "why": "Sony's 55-inch with a Game Menu and ALLM/eARC (HDMI 2.1 compatible) per the listing. 60Hz panel; you pay for the brand and processing.",
-   "price": 62990,
-   "price_checked": "2026-12-09",
+   "price": 66990,
+   "price_checked": "2026-12-12",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F7X5FC43",
    "size_inch": "55"
@@ -418,7 +421,7 @@
    "rank": 3,
    "why": "Wireless under ₹5,000: 2.4GHz USB-A dongle plus Bluetooth 5.2, swivel-to-mute mic; the title lists PS5.",
    "price": 4999,
-   "price_checked": "2026-12-10",
+   "price_checked": "2026-12-12",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DXQ8X9GT",
    "wireless": true
@@ -488,7 +491,7 @@
    "rank": 6,
    "why": "Sony-made wireless headset with 360 Spatial Sound, 28-hour battery and 2.4GHz dongle; the listing says it works with PS5.",
    "price": null,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-12",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0CNPD3NSK",
    "wireless": true,
@@ -561,12 +564,13 @@
    ],
    "rank": 3,
    "why": "The official Xbox controller for Series X|S: textured grips and a hybrid D-pad per the listing.",
-   "price": 6990,
-   "price_checked": "2026-12-08",
-   "availability": "Only 1 left in stock.",
+   "price": null,
+   "price_checked": "2026-12-12",
+   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0FFGQ5KW8",
    "last_price": 6990,
-   "last_price_date": "2026-11-23"
+   "last_price_date": "2026-12-08",
+   "price_note": "Currently unavailable on Amazon.in when checked."
   },
   {
    "asin": "B0F2NCQYTX",
@@ -702,7 +706,7 @@
    "rank": 3,
    "why": "Listing says it carries the HDMI 2.1 Ultra High Speed certification at 48Gbps, with eARC.",
    "price": 1747,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-12",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0CFFFSFFN"
   },
@@ -719,7 +723,7 @@
    "why": "Charges two DualSense or DualSense Edge controllers at once via pogo pins, per the listing.",
    "price": 849,
    "price_checked": "2026-12-10",
-   "availability": "In stock",
+   "availability": "Available to ship in 1-2 days",
    "source": "https://www.amazon.in/dp/B0F8MZV8PK",
    "last_price": 849,
    "last_price_date": "2026-11-27"
