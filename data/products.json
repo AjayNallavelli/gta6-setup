@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -85,7 +85,7 @@
    "rank": 3,
    "why": "Listing shows 3 HDMI 2.1 ports with ALLM and VRR on a QLED panel. Refresh rate is listed as 60Hz, so 4K120 is not advertised.",
    "price": 39990,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-13",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0FJLSNZBW",
    "size_inch": "55"
@@ -103,8 +103,8 @@
    ],
    "rank": 3,
    "why": "Listing shows ALLM and eARC on HDMI and LG's α7 processor. Native 60Hz, so no 4K120.",
-   "price": 43499,
-   "price_checked": "2026-12-09",
+   "price": 47990,
+   "price_checked": "2026-12-13",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GTZ8WM5W",
    "size_inch": "55"
@@ -164,7 +164,7 @@
    "rank": 5,
    "why": "Largest screen here at 65 inches; listing says 120Hz refresh (DLG 288Hz) with VRR and a Game Master mode.",
    "price": 49999,
-   "price_checked": "2026-12-10",
+   "price_checked": "2026-12-13",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GYD83B13",
    "size_inch": "65"
@@ -183,7 +183,7 @@
    "rank": 6,
    "why": "Best match for console gaming in this list: listing shows 3 HDMI 2.1 ports, a 144Hz Game Mode Pro and Dolby Vision on a QLED panel.",
    "price": 42990,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-13",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F4WZWKSL",
    "size_inch": "55"
@@ -243,7 +243,7 @@
    "rank": 2,
    "why": "IPS, 200Hz, 0.5ms (MPRT) and 99% sRGB per the listing. Full HD.",
    "price": 9299,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-13",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H69FXJC8"
   },
@@ -511,7 +511,7 @@
    "rank": 1,
    "why": "Third-party PS5 pad with drift-resistant Hall-effect sticks and a 10-hour battery per the listing. A cheap second pad.",
    "price": 4299,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-13",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0HN49PKLM"
   },
@@ -619,7 +619,7 @@
    "rank": 3,
    "why": "Same drive in 2TB: room for a few more 100GB+ games. Check Sony's M.2 requirements.",
    "price": 42499,
-   "price_checked": "2026-12-10",
+   "price_checked": "2026-12-13",
    "availability": "Only 2 left in stock.",
    "source": "https://www.amazon.in/dp/B0DV32WGWM"
   },
@@ -740,7 +740,7 @@
    "rank": 2,
    "why": "PlayStation-licensed single dock with a weighted base, per the listing.",
    "price": 1299,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-13",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0C8RGL1JG"
   },
@@ -756,7 +756,7 @@
    "rank": 3,
    "why": "PlayStation-licensed dock for two controllers, AC adaptor included, per the listing.",
    "price": 1999,
-   "price_checked": "2026-12-11",
+   "price_checked": "2026-12-13",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DP6N7ZCF"
   },
