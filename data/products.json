@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -85,7 +85,7 @@
    "rank": 3,
    "why": "Listing shows 3 HDMI 2.1 ports with ALLM and VRR on a QLED panel. Refresh rate is listed as 60Hz, so 4K120 is not advertised.",
    "price": 39990,
-   "price_checked": "2026-12-13",
+   "price_checked": "2026-12-14",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0FJLSNZBW",
    "size_inch": "55"
@@ -145,7 +145,7 @@
    "rank": 4,
    "why": "Sony's 55-inch with a Game Menu and ALLM/eARC (HDMI 2.1 compatible) per the listing. 60Hz panel; you pay for the brand and processing.",
    "price": 66990,
-   "price_checked": "2026-12-12",
+   "price_checked": "2026-12-14",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F7X5FC43",
    "size_inch": "55"
@@ -164,7 +164,7 @@
    "rank": 5,
    "why": "Largest screen here at 65 inches; listing says 120Hz refresh (DLG 288Hz) with VRR and a Game Master mode.",
    "price": 49999,
-   "price_checked": "2026-12-13",
+   "price_checked": "2026-12-14",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GYD83B13",
    "size_inch": "65"
@@ -222,7 +222,7 @@
    "rank": 2,
    "why": "23.8-inch IPS, 180Hz, 1ms, HDR10 and 99% sRGB per the listing.",
    "price": null,
-   "price_checked": "2026-12-11",
+   "price_checked": "2026-12-14",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0D4YPL67T",
    "last_price": 9999,
@@ -279,7 +279,7 @@
    "rank": 4,
    "why": "QHD (2560x1440) IPS, 180Hz, and the listing shows 2 HDMI 2.1 ports. Sharper than Full HD at a modest price.",
    "price": 13999,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-14",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H696XFPH"
   },
@@ -706,7 +706,7 @@
    "rank": 3,
    "why": "Listing says it carries the HDMI 2.1 Ultra High Speed certification at 48Gbps, with eARC.",
    "price": 1747,
-   "price_checked": "2026-12-12",
+   "price_checked": "2026-12-14",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0CFFFSFFN"
   },
