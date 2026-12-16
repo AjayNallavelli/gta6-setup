@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -222,7 +222,7 @@
    "rank": 2,
    "why": "23.8-inch IPS, 180Hz, 1ms, HDR10 and 99% sRGB per the listing.",
    "price": null,
-   "price_checked": "2026-12-15",
+   "price_checked": "2026-12-16",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0D4YPL67T",
    "last_price": 9999,
@@ -332,8 +332,8 @@
    ],
    "rank": 3,
    "why": "QHD Fast IPS, 180Hz, HDR10 and a 3-year manufacturer warranty per the listing. HDMI 2.0 only.",
-   "price": 17999,
-   "price_checked": "2026-12-10",
+   "price": 20442,
+   "price_checked": "2026-12-16",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GF2QG5K3"
   },
@@ -421,7 +421,7 @@
    "rank": 3,
    "why": "Wireless under ₹5,000: 2.4GHz USB-A dongle plus Bluetooth 5.2, swivel-to-mute mic; the title lists PS5.",
    "price": 4999,
-   "price_checked": "2026-12-12",
+   "price_checked": "2026-12-16",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DXQ8X9GT",
    "wireless": true
@@ -474,7 +474,7 @@
    "rank": 5,
    "why": "Wireless USB dongle, 236g, 33 hours battery per the listing; compatible with PS4/PS5.",
    "price": 7999,
-   "price_checked": "2026-12-09",
+   "price_checked": "2026-12-16",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0B4RNCRNS",
    "wireless": true
@@ -603,7 +603,7 @@
    "rank": 2,
    "why": "M.2 2280 PCIe 4.0 NVMe, up to 7,100MB/s read, with heatsink per the listing: the form factor and heatsink the PS5's M.2 slot needs. Check Sony's M.2 requirements before buying.",
    "price": 18389,
-   "price_checked": "2026-12-08",
+   "price_checked": "2026-12-16",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DV3C5HQH"
   },
@@ -670,7 +670,7 @@
    "rank": 1,
    "why": "Listing says 48Gbps with 4K at 120Hz support. Cheapest HDMI 2.1 cable here.",
    "price": 499,
-   "price_checked": "2026-12-11",
+   "price_checked": "2026-12-16",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07VSG5SXZ"
   },
@@ -688,7 +688,7 @@
    "rank": 2,
    "why": "Listing says 48Gbps, 4K@120Hz, ALLM, eARC.",
    "price": 1229,
-   "price_checked": "2026-12-15",
+   "price_checked": "2026-12-16",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08HRG2MB5"
   },
@@ -721,12 +721,13 @@
    ],
    "rank": 1,
    "why": "Charges two DualSense or DualSense Edge controllers at once via pogo pins, per the listing.",
-   "price": 849,
-   "price_checked": "2026-12-10",
-   "availability": "Available to ship in 1-2 days",
+   "price": null,
+   "price_checked": "2026-12-16",
+   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0F8MZV8PK",
    "last_price": 849,
-   "last_price_date": "2026-11-27"
+   "last_price_date": "2026-12-10",
+   "price_note": "Currently unavailable on Amazon.in when checked."
   },
   {
    "asin": "B0C8RGL1JG",
@@ -756,7 +757,7 @@
    "rank": 3,
    "why": "PlayStation-licensed dock for two controllers, AC adaptor included, per the listing.",
    "price": 1999,
-   "price_checked": "2026-12-13",
+   "price_checked": "2026-12-16",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DP6N7ZCF"
   },
