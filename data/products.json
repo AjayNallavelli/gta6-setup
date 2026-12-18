@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -104,7 +104,7 @@
    "rank": 3,
    "why": "Listing shows ALLM and eARC on HDMI and LG's α7 processor. Native 60Hz, so no 4K120.",
    "price": 43499,
-   "price_checked": "2026-12-17",
+   "price_checked": "2026-12-18",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GTZ8WM5W",
    "size_inch": "55"
@@ -222,7 +222,7 @@
    "rank": 2,
    "why": "23.8-inch IPS, 180Hz, 1ms, HDR10 and 99% sRGB per the listing.",
    "price": null,
-   "price_checked": "2026-12-16",
+   "price_checked": "2026-12-18",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0D4YPL67T",
    "last_price": 9999,
@@ -351,7 +351,7 @@
    "rank": 6,
    "why": "True 4K IPS with 2 HDMI 2.1 ports per the listing: the monitor to pick for 4K at high refresh from a console.",
    "price": 28999,
-   "price_checked": "2026-12-15",
+   "price_checked": "2026-12-18",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H7VRS6S9"
   },
@@ -565,7 +565,7 @@
    "rank": 3,
    "why": "The official Xbox controller for Series X|S: textured grips and a hybrid D-pad per the listing.",
    "price": null,
-   "price_checked": "2026-12-12",
+   "price_checked": "2026-12-18",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0FFGQ5KW8",
    "last_price": 6990,
