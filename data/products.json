@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -66,7 +66,7 @@
    "rank": 2,
    "why": "Entry 55-inch 4K with Dolby Vision; listing mentions a 120Hz game booster (DLG) but a 60Hz native panel, and 3 HDMI ports.",
    "price": 37999,
-   "price_checked": "2026-12-15",
+   "price_checked": "2026-12-19",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F6YVKDR2",
    "size_inch": "55"
@@ -403,8 +403,8 @@
    ],
    "rank": 3,
    "why": "50mm drivers and a flip-to-mute mic; the listing says consoles connect with the 3.5mm cable.",
-   "price": 4495,
-   "price_checked": "2026-12-08",
+   "price": 5299,
+   "price_checked": "2026-12-19",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07QB2Y272",
    "wireless": false
@@ -491,7 +491,7 @@
    "rank": 6,
    "why": "Sony-made wireless headset with 360 Spatial Sound, 28-hour battery and 2.4GHz dongle; the listing says it works with PS5.",
    "price": null,
-   "price_checked": "2026-12-12",
+   "price_checked": "2026-12-19",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0CNPD3NSK",
    "wireless": true,
