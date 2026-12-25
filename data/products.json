@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -14,7 +14,7 @@
    "rank": 1,
    "why": "Sony's current PS5 (Slim). GTA 6 is listed for PS5 on Rockstar's and PlayStation's official pages.",
    "price": null,
-   "price_checked": "2026-12-24",
+   "price_checked": "2026-12-25",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0GNMKL3VP",
    "price_note": "Currently unavailable on Amazon.in when checked."
@@ -144,7 +144,7 @@
    "rank": 4,
    "why": "Sony's 55-inch with a Game Menu and ALLM/eARC (HDMI 2.1 compatible) per the listing. 60Hz panel; you pay for the brand and processing.",
    "price": 62990,
-   "price_checked": "2026-12-24",
+   "price_checked": "2026-12-25",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F7X5FC43",
    "size_inch": "55"
@@ -163,7 +163,7 @@
    "rank": 5,
    "why": "Largest screen here at 65 inches; listing says 120Hz refresh (DLG 288Hz) with VRR and a Game Master mode.",
    "price": 49999,
-   "price_checked": "2026-12-24",
+   "price_checked": "2026-12-25",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GYD83B13",
    "size_inch": "65"
@@ -296,7 +296,7 @@
    "rank": 4,
    "why": "QHD IPS with HDMI 2.1 and DisplayPort 1.4 per the listing, 90% DCI-P3 and HDR10.",
    "price": 13999,
-   "price_checked": "2026-12-24",
+   "price_checked": "2026-12-25",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08B7VX691"
   },
@@ -473,7 +473,7 @@
    "rank": 5,
    "why": "Wireless USB dongle, 236g, 33 hours battery per the listing; compatible with PS4/PS5.",
    "price": 7999,
-   "price_checked": "2026-12-24",
+   "price_checked": "2026-12-25",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0B4RNCRNS",
    "wireless": true
@@ -526,8 +526,8 @@
    "rank": 3,
    "why": "Sony's own PS5 controller with haptics and adaptive triggers, in a special-edition colour (the standard DualSense listing was unavailable when checked).",
    "price": 7490,
-   "price_checked": "2026-12-24",
-   "availability": "In stock",
+   "price_checked": "2026-12-25",
+   "availability": "Only 2 left in stock.",
    "source": "https://www.amazon.in/dp/B0HGGC5XGQ",
    "last_price": 7490,
    "last_price_date": "2026-11-19"
@@ -581,7 +581,7 @@
    "rank": 3,
    "why": "Same official Xbox controller in white.",
    "price": null,
-   "price_checked": "2026-12-24",
+   "price_checked": "2026-12-25",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0F2NCQYTX",
    "last_price": 6990,
