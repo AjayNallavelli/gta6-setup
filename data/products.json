@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -144,7 +144,7 @@
    "rank": 4,
    "why": "Sony's 55-inch with a Game Menu and ALLM/eARC (HDMI 2.1 compatible) per the listing. 60Hz panel; you pay for the brand and processing.",
    "price": 66990,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-28",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F7X5FC43",
    "size_inch": "55"
@@ -770,13 +770,12 @@
    ],
    "rank": 2,
    "why": "Rechargeable battery pack and USB-C cable for the Xbox controller, per the listing.",
-   "price": null,
-   "price_checked": "2026-12-26",
-   "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "price": 2499,
+   "price_checked": "2026-12-28",
+   "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08HLWNLDH",
    "last_price": 2499,
-   "last_price_date": "2026-12-24",
-   "price_note": "Currently unavailable on Amazon.in when checked."
+   "last_price_date": "2026-12-24"
   }
  ]
 }
