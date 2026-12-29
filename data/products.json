@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -66,7 +66,7 @@
    "rank": 2,
    "why": "Entry 55-inch 4K with Dolby Vision; listing mentions a 120Hz game booster (DLG) but a 60Hz native panel, and 3 HDMI ports.",
    "price": 36999,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F6YVKDR2",
    "size_inch": "55"
@@ -365,7 +365,7 @@
    "rank": 1,
    "why": "Wired PS5/PS4/PC headset with 50mm drivers, flip-to-mute mic and Tempest 3D Audio support per the listing. Cheapest here.",
    "price": 2299,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-29",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F18JLKZW",
    "wireless": false
@@ -564,7 +564,7 @@
    "rank": 3,
    "why": "The official Xbox controller for Series X|S: textured grips and a hybrid D-pad per the listing.",
    "price": null,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-29",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0FFGQ5KW8",
    "last_price": 6990,
