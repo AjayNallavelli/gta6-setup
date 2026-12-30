@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -350,7 +350,7 @@
    "rank": 6,
    "why": "True 4K IPS with 2 HDMI 2.1 ports per the listing: the monitor to pick for 4K at high refresh from a console.",
    "price": 28999,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-30",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H7VRS6S9"
   },
@@ -384,7 +384,7 @@
    "rank": 3,
    "why": "3.5mm wired, 50mm drivers, memory-foam cushions; the listing says multi-platform (PC/PS/Xbox/Switch/Mobile).",
    "price": 3695,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-30",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B086PKMZ21",
    "wireless": false
@@ -473,8 +473,8 @@
    "rank": 5,
    "why": "Wireless USB dongle, 236g, 33 hours battery per the listing; compatible with PS4/PS5.",
    "price": 7999,
-   "price_checked": "2026-12-26",
-   "availability": "In stock",
+   "price_checked": "2026-12-30",
+   "availability": "Only 2 left in stock.",
    "source": "https://www.amazon.in/dp/B0B4RNCRNS",
    "wireless": true
   },
@@ -545,7 +545,7 @@
    "rank": 5,
    "why": "Remappable inputs, swappable back buttons and changeable stick caps per the listing. Pricey; for players who want the customisation.",
    "price": null,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-30",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0BMPLHLZ9",
    "last_price": 18249,
