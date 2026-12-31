@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -14,7 +14,7 @@
    "rank": 1,
    "why": "Sony's current PS5 (Slim). GTA 6 is listed for PS5 on Rockstar's and PlayStation's official pages.",
    "price": null,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-31",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0GNMKL3VP",
    "price_note": "Currently unavailable on Amazon.in when checked."
@@ -201,8 +201,8 @@
    "rank": 1,
    "why": "Cheapest option here: Rapid IPS, 200Hz, HDMI 2.0b input listed at FHD@200Hz. Full HD only.",
    "price": 8599,
-   "price_checked": "2026-12-26",
-   "availability": "Only 1 left in stock.",
+   "price_checked": "2026-12-31",
+   "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0DQP36N7T",
    "last_price": 8599,
    "last_price_date": "2026-11-19"
@@ -332,7 +332,7 @@
    "rank": 3,
    "why": "QHD Fast IPS, 180Hz, HDR10 and a 3-year manufacturer warranty per the listing. HDMI 2.0 only.",
    "price": 19299,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-31",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0GF2QG5K3"
   },
@@ -365,7 +365,7 @@
    "rank": 1,
    "why": "Wired PS5/PS4/PC headset with 50mm drivers, flip-to-mute mic and Tempest 3D Audio support per the listing. Cheapest here.",
    "price": 2299,
-   "price_checked": "2026-12-29",
+   "price_checked": "2026-12-31",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F18JLKZW",
    "wireless": false
@@ -384,7 +384,7 @@
    "rank": 3,
    "why": "3.5mm wired, 50mm drivers, memory-foam cushions; the listing says multi-platform (PC/PS/Xbox/Switch/Mobile).",
    "price": 3695,
-   "price_checked": "2026-12-30",
+   "price_checked": "2026-12-31",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B086PKMZ21",
    "wireless": false
@@ -402,8 +402,8 @@
    ],
    "rank": 3,
    "why": "50mm drivers and a flip-to-mute mic; the listing says consoles connect with the 3.5mm cable.",
-   "price": 4495,
-   "price_checked": "2026-12-26",
+   "price": 5299,
+   "price_checked": "2026-12-31",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B07QB2Y272",
    "wireless": false
@@ -583,7 +583,7 @@
    "rank": 3,
    "why": "Same official Xbox controller in white.",
    "price": null,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-31",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0F2NCQYTX",
    "last_price": 6990,
@@ -650,7 +650,7 @@
    "rank": 3,
    "why": "Xbox Series X|S games must run from internal SSD or an expansion card; the listing says the C50 matches internal storage performance. No price shown when checked.",
    "price": null,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-31",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0C44XVWCH",
    "price_note": "Currently unavailable on Amazon.in when checked."
@@ -687,7 +687,7 @@
    "rank": 2,
    "why": "Listing says 48Gbps, 4K@120Hz, ALLM, eARC.",
    "price": 1229,
-   "price_checked": "2026-12-27",
+   "price_checked": "2026-12-31",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08HRG2MB5"
   },
@@ -721,7 +721,7 @@
    "rank": 1,
    "why": "Charges two DualSense or DualSense Edge controllers at once via pogo pins, per the listing.",
    "price": 849,
-   "price_checked": "2026-12-26",
+   "price_checked": "2026-12-31",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0F8MZV8PK",
    "last_price": 849,
