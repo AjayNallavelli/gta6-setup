@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "currency": "INR",
  "source": "amazon.in product pages",
  "products": [
@@ -46,7 +46,7 @@
    "rank": 1,
    "why": "Xbox Series X|S is a listed GTA 6 platform. Amazon.in only showed a third-party seller at an abnormal price when checked.",
    "price": null,
-   "price_checked": "2027-01-01",
+   "price_checked": "2027-01-02",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B08H75RTZ8",
    "ignore_price": true,
@@ -242,7 +242,7 @@
    "rank": 2,
    "why": "IPS, 200Hz, 0.5ms (MPRT) and 99% sRGB per the listing. Full HD.",
    "price": 9799,
-   "price_checked": "2027-01-01",
+   "price_checked": "2027-01-02",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H69FXJC8"
   },
@@ -278,7 +278,7 @@
    "rank": 4,
    "why": "QHD (2560x1440) IPS, 180Hz, and the listing shows 2 HDMI 2.1 ports. Sharper than Full HD at a modest price.",
    "price": 14499,
-   "price_checked": "2027-01-01",
+   "price_checked": "2027-01-02",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B0H696XFPH"
   },
@@ -548,7 +548,7 @@
    "rank": 5,
    "why": "Remappable inputs, swappable back buttons and changeable stick caps per the listing. Pricey; for players who want the customisation.",
    "price": null,
-   "price_checked": "2027-01-01",
+   "price_checked": "2027-01-02",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0BMPLHLZ9",
    "last_price": 18249,
@@ -586,7 +586,7 @@
    "rank": 3,
    "why": "Same official Xbox controller in white.",
    "price": null,
-   "price_checked": "2027-01-01",
+   "price_checked": "2027-01-02",
    "availability": "Currently unavailable. We don't know when or if this item will be back in stock.",
    "source": "https://www.amazon.in/dp/B0F2NCQYTX",
    "last_price": 6990,
@@ -637,8 +637,8 @@
    "rank": 4,
    "why": "Listed as an officially licensed M.2 SSD for PS5 with a PS5-specific heatsink, up to 7,300MB/s read. The safest, most expensive choice.",
    "price": 59990,
-   "price_checked": "2027-01-01",
-   "availability": "In stock",
+   "price_checked": "2027-01-02",
+   "availability": "Only 2 left in stock.",
    "source": "https://www.amazon.in/dp/B0C47ZX1WB"
   },
   {
@@ -690,7 +690,7 @@
    "rank": 2,
    "why": "Listing says 48Gbps, 4K@120Hz, ALLM, eARC.",
    "price": 1229,
-   "price_checked": "2027-01-01",
+   "price_checked": "2027-01-02",
    "availability": "In stock",
    "source": "https://www.amazon.in/dp/B08HRG2MB5"
   },
